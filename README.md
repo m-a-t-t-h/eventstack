@@ -1,3 +1,9 @@
+# EventStack
+
+---
+
+**A project by Matt Hoskison**
+
 > _**"Growing as a programmer is making an escalating series of increasingly sophisticated mistakes until it's called a
 distributed system."**_
 >
@@ -10,15 +16,14 @@ and web application deployment and hosting tools architected as a distributed sy
 written almost entirely in PHP/Laravel - with a dash of bash for seasoning, Inertia/Vue3 for flavouring
 and Ansible, Docker and RabbitMQ as fundamental ingredients. Think Laravel Cloud, but it's not that at all.
 
-# EventStack
 
 EventStack is in active early development towards a PoC scheduled for early 2027.
 In the meantime, most repos are marked as private whilst development happens apace.
 
 ## Component repos ##
 
-* [eventstack](###eventstack)
-* [eventstack-ansible](###eventstack-ansible)
+* [eventstack](#eventstack)
+* [eventstack-ansible](#eventstack-ansible)
 * [eventstack-bridge-phonetrack](###eventstack-bridge-phonetrack)  
 * [eventstack-bridge-websocketbroadcast](###eventstack-bridge-websocketbroadcast)  
 * [eventstack-common](###eventstack-common)  
